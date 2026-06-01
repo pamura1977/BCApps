@@ -4,8 +4,6 @@ using System.Environment.Configuration;
 
 codeunit 8020 "Personalization Data Mgmt."
 {
-    Access = Internal;
-
     internal procedure SetDataPagePersonalization(ObjectType: Option ,,,Report,,,XMLport,,Page; ObjectID: Text; ValueName: Code[40]; Value: Text)
     var
         PageDataPersonalization: Record "Page Data Personalization";

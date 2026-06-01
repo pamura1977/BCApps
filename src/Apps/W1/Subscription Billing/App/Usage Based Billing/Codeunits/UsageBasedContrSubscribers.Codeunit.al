@@ -10,8 +10,6 @@ using Microsoft.Sales.Posting;
 
 codeunit 8028 "Usage Based Contr. Subscribers"
 {
-    Access = Internal;
-
     var
         UsageBasedDocTypeConv: Codeunit "Usage Based Doc. Type Conv.";
         NotReferenceTypeVendorErr: Label 'The field Usage Data Vendor Reference Entry No. can only be filled for lines with the Reference Type "Vendor".';
